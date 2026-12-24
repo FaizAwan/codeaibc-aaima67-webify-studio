@@ -1,5 +1,19 @@
-# webify-studio
+# KRONOS Streetwear — Demo Storefront
 
-Built by **Aaima Aamir** with CodeAIBC Studio.
+A static, single-page streetwear e-commerce front end: hero, filterable product grid,
+cart drawer with quantity controls, simulated checkout, lookbook and newsletter form.
 
-Live website: https://codeaibc.commandercity.org/aaima67/webify-studio/
+## Tech
+- Plain HTML / CSS / JavaScript (no build step, no dependencies)
+- Cart persisted in `localStorage` (browser-only demo data)
+- Google Fonts: Archivo (display) + Space Grotesk (body)
+
+## Run
+Open `index.html` in a browser, or serve the folder:
+```
+npx serve .
+```
+
+## Notes
+- Checkout and newsletter signup are simulated — no backend, no payments.
+- Product data lives in `js/app.js` (`PRODUCTS` array); images are Unsplash placeholders.
